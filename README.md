@@ -18,14 +18,13 @@ Full analysis notebook: STB_Assessment_Amelia_Chow.ipynb
 Source: STB Inbound Tourism Survey Dataset (A&I Assessment - Dataset.xlsx)
 Sample Size: 1,883 respondents across 57 survey attributes (demographics, itinerary routes, transit stops, multi-category expenditure, and activity flags).
 
-🛠️ Tools & Libraries Used
+🛠️ # Tools & Libraries Used
 - Python (Data cleaning, transformation, and statistical analysis)
 - Pandas & NumPy (Survey data manipulation and aggregation)
 - Matplotlib & Seaborn (Visualizations, distributions, and demographic profiles)
 - Jupyter Notebook (Interactive EDA environment)
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-📁 Project Workflow
+📁 # Project Workflow
 1. 🧹 Data Cleaning & Preparation
 - Handled missing values across routing fields (Q85a_LastCountry, Q115a_NextCountry) and survey item flags (e.g., C8b_1_7).
 - Formatted and mapped categorical variables including age ranges, accommodation types, carrier classes, and purpose of visit (POV).
