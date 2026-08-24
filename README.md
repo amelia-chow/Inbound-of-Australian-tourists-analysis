@@ -6,8 +6,7 @@ An exploratory data analysis and segmentation study on inbound Australian visito
 
 This project was developed as part of an assessment test for the Singapore Tourism Board (STB) to generate actionable data-driven insights and strategic tourism recommendations.
 
-Full analysis notebook: STB_Assessment_Amelia_Chow.ipynb
-
+Full analysis notebook [here](https://github.com/amelia-chow/Inbound-of-Australian-tourists-analysis/blob/main/STB_Assessment_Amelia_Chow.ipynb)
 # Project Objectives
 - Understand Australian Visitor Demographics: Analyze traveler profile distributions including age brackets, gender splits, and travel frequencies.
 - Deconstruct Travel & Booking Behaviors: Examine modes of arrival and departure, carrier choices (LCC vs. FSC), length of stay, and purpose of visit (POV).
@@ -15,7 +14,7 @@ Full analysis notebook: STB_Assessment_Amelia_Chow.ipynb
 - Identify Activity & Attraction Preferences: Map key activities and touchpoints engaged by Australian tourists to guide targeted marketing strategies.
 
 # Dataset
-Source: STB Inbound Tourism Survey Dataset (A&I Assessment - Dataset.xlsx)
+Source: STB Inbound Tourism Survey Dataset
 Sample Size: 1,883 respondents across 57 survey attributes (demographics, itinerary routes, transit stops, multi-category expenditure, and activity flags).
 
 🛠️ # Tools & Libraries Used
